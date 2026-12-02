@@ -117,6 +117,7 @@ nav:
                     - API reference: 'Coiote_IoT_DM/API_documentation/api_reference.md'
             - 'Release Notes':
                         - 2026:
+                            - 'Coiote_IoT_DM/Release_Notes/v2026.23.0.md'
                             - 'Coiote_IoT_DM/Release_Notes/v2026.22.0.md'
                             - 'Coiote_IoT_DM/Release_Notes/v2026.21.0.md'
                             - 'Coiote_IoT_DM/Release_Notes/v2026.20.0.md'
