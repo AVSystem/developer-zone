@@ -16,7 +16,7 @@ jobs:
           python-version: 3.12
       - run: npm install
       - run: npm install gulp-cli
-      - run: gulp build 
+      - run: ./node_modules/.bin/gulp build
       - run: pip install -Iv mkdocs-material==6.2.6
       - run: pip install mkdocs-git-revision-date-localized-plugin
       - run: pip install mkdocs-redirects
